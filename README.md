@@ -1,5 +1,7 @@
 # Brasil, Escada, PE-045
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729625.svg)](https://doi.org/10.5281/zenodo.24729625)
+
 **FloodCar in-vehicle road-flood dataset.** Every frame of one smartphone video recorded from inside a car in
 Escada, Pernambuco (PE), Brazil, in two versions: the original frame and the frame processed by the
 FloodCar road-condition model (instance masks, class and confidence). The original video is attached to the
@@ -66,15 +68,17 @@ want an area removed, please open an issue.
 
 ## How to cite
 
-de Lima, Y.G.S., Cavalcanti, D.J.M.: Brasil, Escada, PE-045: FloodCar in-vehicle road-flood dataset (2026). https://github.com/ygsl2/brasil-escada-pe-045
+de Lima, Y.G.S., Cavalcanti, D.J.M.: Brasil, Escada, PE-045: FloodCar in-vehicle road-flood dataset (v1.0.1). Zenodo (2026). https://doi.org/10.5281/zenodo.24729625
 
 ```bibtex
 @misc{floodcar_brasil_escada_pe_045,
   author       = {de Lima, Yulle Gustavo Siqueira and Cavalcanti, David Junio Mota},
   title        = {Brasil, Escada, PE-045: FloodCar in-vehicle road-flood dataset},
   year         = {2026},
-  howpublished = {\url{https://github.com/ygsl2/brasil-escada-pe-045}},
-  note         = {Version 1.0}
+  publisher    = {Zenodo},
+  version      = {v1.0.1},
+  doi          = {10.5281/zenodo.24729625},
+  url          = {https://doi.org/10.5281/zenodo.24729625}
 }
 ```
 

@@ -1,0 +1,15 @@
+{
+  "upload_type": "dataset",
+  "title": "Brasil, Escada, PE-045: FloodCar in-vehicle road-flood dataset",
+  "creators": [
+    {"name": "de Lima, Yulle Gustavo Siqueira", "affiliation": "Center for Informatics (CIn), Federal University of Pernambuco (UFPE)"},
+    {"name": "Cavalcanti, David Junio Mota", "affiliation": "Center for Informatics (CIn), Federal University of Pernambuco (UFPE)"}
+  ],
+  "description": "Every frame of one smartphone video recorded from inside a car on the PE-045 state highway in Escada, Pernambuco, Brazil, in two versions: the original frame and the frame segmented by the FloodCar v5c road-condition model (YOLOv8n-Seg; flooded, attention, wet, dry; confidence threshold 0.40). Faces and vehicle licence plates are blurred. 405 frames, 30 FPS, 960x1280 px. The original video (blurred, with audio and GPS metadata) is attached to the GitHub release.",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["urban flooding", "road condition", "instance segmentation", "in-vehicle camera", "YOLOv8", "Brazil"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/ygsl2/brasil-escada-pe-045", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
