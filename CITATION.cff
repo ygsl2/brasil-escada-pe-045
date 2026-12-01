@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Brasil, Escada, PE-045: FloodCar in-vehicle road-flood dataset"
+version: "1.0"
+date-released: "2026-12-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/ygsl2/brasil-escada-pe-045"
+url: "https://github.com/ygsl2/brasil-escada-pe-045"
+keywords:
+  - urban flooding
+  - road condition
+  - instance segmentation
+  - in-vehicle camera
+  - YOLOv8
+authors:
+  - family-names: "de Lima"
+    given-names: "Yulle Gustavo Siqueira"
+  - family-names: "Cavalcanti"
+    given-names: "David Junio Mota"
